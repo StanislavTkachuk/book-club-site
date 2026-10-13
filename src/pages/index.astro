@@ -1,0 +1,193 @@
+---
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="ru" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Книжный клуб «Читаем вместе» — читаем у камина, обсуждаем то, что важно." />
+    <title>Книжный клуб «Читаем вместе»</title>
+  </head>
+  <body class="bg-[#f4ead5] text-stone-800 font-serif antialiased">
+
+    <!-- Шапка -->
+    <header class="sticky top-0 z-50 bg-stone-900/95 backdrop-blur border-b-2 border-amber-700/40 shadow-lg shadow-stone-900/20">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+        <a href="#" class="text-xl font-bold text-amber-100 tracking-wide">
+          <span class="text-orange-500">✦</span> Читаем вместе
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-amber-50/90">
+          <a href="#about" class="hover:text-orange-400 transition">О клубе</a>
+          <a href="#meetings" class="hover:text-orange-400 transition">Встречи</a>
+          <a href="#books" class="hover:text-orange-400 transition">Книги</a>
+          <a href="#join" class="hover:text-orange-400 transition">Контакты</a>
+        </nav>
+        <a href="#join" class="bg-gradient-to-b from-orange-500 to-red-700 text-amber-50 px-4 py-2 rounded-lg text-sm font-semibold shadow-md shadow-red-900/40 hover:from-orange-400 hover:to-red-600 transition">
+          Присоединиться
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#f4ead5] via-[#efe1c4] to-[#e6d3ac]"></div>
+      <div class="relative max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-red-800 font-semibold mb-3 tracking-[0.2em] text-xs uppercase">Книжный клуб у камина</p>
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6 text-stone-900">
+            Читаем вместе — <span class="text-orange-700">обсуждаем то, что важно</span>
+          </h1>
+          <p class="text-stone-700 text-lg mb-8 leading-relaxed">
+            Каждые две недели встречаемся у камина, чтобы поговорить о книгах, поделиться мыслями и найти новых друзей.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#join" class="bg-gradient-to-b from-orange-500 to-red-700 text-amber-50 px-6 py-3 rounded-lg font-semibold shadow-lg shadow-red-900/40 hover:from-orange-400 hover:to-red-600 hover:shadow-xl transition">
+              Стать участником
+            </a>
+            <a href="#meetings" class="border-2 border-stone-700 text-stone-800 px-6 py-3 rounded-lg font-semibold hover:bg-stone-800 hover:text-amber-100 transition">
+              Ближайшие встречи
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="absolute -inset-4 bg-gradient-to-br from-orange-500/30 via-red-800/20 to-transparent rounded-3xl blur-2xl"></div>
+          <div class="relative bg-gradient-to-br from-stone-800 to-stone-900 rounded-2xl p-10 flex items-center justify-center min-h-[340px] shadow-2xl shadow-stone-900/50 border border-amber-800/30">
+            <span class="text-9xl drop-shadow-[0_0_30px_rgba(249,115,22,0.6)]">📖</span>
+            <div class="absolute top-4 right-4 text-3xl opacity-70">🕯️</div>
+            <div class="absolute bottom-4 left-4 text-3xl opacity-70">🔥</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О клубе -->
+    <section id="about" class="py-20 bg-[#efe1c4] border-y border-amber-800/20">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-12">
+          <p class="text-red-800 text-xs font-bold tracking-[0.3em] uppercase mb-2">О нас</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-stone-900">Что такое наш клуб</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="text-center p-8 rounded-xl bg-[#f4ead5] border border-amber-800/20 shadow-lg shadow-amber-900/10 hover:shadow-xl hover:shadow-orange-900/20 transition">
+            <div class="text-5xl mb-4">☕</div>
+            <h3 class="text-xl font-bold mb-3 text-stone-900">Уютные встречи</h3>
+            <p class="text-stone-700 leading-relaxed">Обсуждаем книги у камина за чашкой кофе или чая.</p>
+          </div>
+          <div class="text-center p-8 rounded-xl bg-[#f4ead5] border border-amber-800/20 shadow-lg shadow-amber-900/10 hover:shadow-xl hover:shadow-orange-900/20 transition">
+            <div class="text-5xl mb-4">🗣️</div>
+            <h3 class="text-xl font-bold mb-3 text-stone-900">Живые дискуссии</h3>
+            <p class="text-stone-700 leading-relaxed">Делимся мнениями без осуждения и спорим по-доброму.</p>
+          </div>
+          <div class="text-center p-8 rounded-xl bg-[#f4ead5] border border-amber-800/20 shadow-lg shadow-amber-900/10 hover:shadow-xl hover:shadow-orange-900/20 transition">
+            <div class="text-5xl mb-4">🤝</div>
+            <h3 class="text-xl font-bold mb-3 text-stone-900">Новые друзья</h3>
+            <p class="text-stone-700 leading-relaxed">Находим единомышленников и вместе растём.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Встречи -->
+    <section id="meetings" class="py-20 bg-[#f4ead5]">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-12">
+          <p class="text-red-800 text-xs font-bold tracking-[0.3em] uppercase mb-2">Календарь</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-stone-900">Ближайшие встречи</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="group bg-gradient-to-b from-[#faf3e0] to-[#efe1c4] rounded-xl border border-amber-800/20 p-6 shadow-lg shadow-amber-900/15 hover:shadow-2xl hover:shadow-orange-900/25 hover:-translate-y-1 transition-all">
+            <p class="text-sm font-bold text-red-700 mb-2">15 ноября · 19:00</p>
+            <h3 class="text-xl font-bold mb-3 text-stone-900">«Мастер и Маргарита»</h3>
+            <p class="text-stone-700 mb-4 leading-relaxed">Обсуждаем первую часть. Приносите любимые цитаты.</p>
+            <p class="text-sm text-stone-600 border-t border-amber-800/20 pt-3">📍 Кафе «Глава», ул. Пушкина, 10</p>
+          </article>
+          <article class="group bg-gradient-to-b from-[#faf3e0] to-[#efe1c4] rounded-xl border border-amber-800/20 p-6 shadow-lg shadow-amber-900/15 hover:shadow-2xl hover:shadow-orange-900/25 hover:-translate-y-1 transition-all">
+            <p class="text-sm font-bold text-red-700 mb-2">29 ноября · 19:00</p>
+            <h3 class="text-xl font-bold mb-3 text-stone-900">«1984»</h3>
+            <p class="text-stone-700 mb-4 leading-relaxed">Говорим об антиутопии и её актуальности сегодня.</p>
+            <p class="text-sm text-stone-600 border-t border-amber-800/20 pt-3">📍 Библиотека №5, ул. Ленина, 3</p>
+          </article>
+          <article class="group bg-gradient-to-b from-[#faf3e0] to-[#efe1c4] rounded-xl border border-amber-800/20 p-6 shadow-lg shadow-amber-900/15 hover:shadow-2xl hover:shadow-orange-900/25 hover:-translate-y-1 transition-all">
+            <p class="text-sm font-bold text-red-700 mb-2">13 декабря · 19:00</p>
+            <h3 class="text-xl font-bold mb-3 text-stone-900">«Тень горы»</h3>
+            <p class="text-stone-700 mb-4 leading-relaxed">Новогодняя встреча с обменом книгами.</p>
+            <p class="text-sm text-stone-600 border-t border-amber-800/20 pt-3">📍 Кафе «Глава», ул. Пушкина, 10</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Книги месяца -->
+    <section id="books" class="py-20 bg-gradient-to-b from-[#e6d3ac] to-[#efe1c4] border-y border-amber-800/20">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-12">
+          <p class="text-red-800 text-xs font-bold tracking-[0.3em] uppercase mb-2">Читаем сейчас</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-stone-900">Книги месяца</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="bg-[#f4ead5] rounded-xl overflow-hidden border border-amber-800/20 shadow-lg shadow-amber-900/15 hover:shadow-2xl hover:shadow-orange-900/25 hover:-translate-y-1 transition-all">
+            <div class="h-48 bg-gradient-to-br from-red-800 to-stone-900 flex items-center justify-center text-6xl">📕</div>
+            <div class="p-5">
+              <h3 class="font-bold text-lg text-stone-900">Мастер и Маргарита</h3>
+              <p class="text-sm text-stone-600 italic">Михаил Булгаков</p>
+            </div>
+          </article>
+          <article class="bg-[#f4ead5] rounded-xl overflow-hidden border border-amber-800/20 shadow-lg shadow-amber-900/15 hover:shadow-2xl hover:shadow-orange-900/25 hover:-translate-y-1 transition-all">
+            <div class="h-48 bg-gradient-to-br from-orange-700 to-stone-900 flex items-center justify-center text-6xl">📗</div>
+            <div class="p-5">
+              <h3 class="font-bold text-lg text-stone-900">1984</h3>
+              <p class="text-sm text-stone-600 italic">Джордж Оруэлл</p>
+            </div>
+          </article>
+          <article class="bg-[#f4ead5] rounded-xl overflow-hidden border border-amber-800/20 shadow-lg shadow-amber-900/15 hover:shadow-2xl hover:shadow-orange-900/25 hover:-translate-y-1 transition-all">
+            <div class="h-48 bg-gradient-to-br from-amber-700 to-stone-900 flex items-center justify-center text-6xl">📘</div>
+            <div class="p-5">
+              <h3 class="font-bold text-lg text-stone-900">Тень горы</h3>
+              <p class="text-sm text-stone-600 italic">Грегори Дэвид Робертс</p>
+            </div>
+          </article>
+          <article class="bg-[#f4ead5] rounded-xl overflow-hidden border border-amber-800/20 shadow-lg shadow-amber-900/15 hover:shadow-2xl hover:shadow-orange-900/25 hover:-translate-y-1 transition-all">
+            <div class="h-48 bg-gradient-to-br from-stone-700 to-stone-900 flex items-center justify-center text-6xl">📙</div>
+            <div class="p-5">
+              <h3 class="font-bold text-lg text-stone-900">Шантарам</h3>
+              <p class="text-sm text-stone-600 italic">Грегори Дэвид Робертс</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Присоединиться -->
+    <section id="join" class="relative py-20 bg-gradient-to-br from-stone-900 via-[#3a2418] to-stone-900 overflow-hidden">
+      <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_50%_50%,rgba(249,115,22,0.5),transparent_60%)]"></div>
+      <div class="relative max-w-3xl mx-auto px-4 text-center">
+        <p class="text-orange-400 text-xs font-bold tracking-[0.3em] uppercase mb-3">Приглашение</p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-amber-50">Хочешь присоединиться?</h2>
+        <p class="text-amber-100/80 mb-8 text-lg">Оставь заявку, и мы напишем тебе о следующей встрече.</p>
+        <form class="grid sm:grid-cols-2 gap-4 max-w-xl mx-auto text-left">
+          <input type="text" placeholder="Твоё имя" class="px-4 py-3 rounded-lg bg-[#f4ead5] text-stone-900 placeholder-stone-500 border border-amber-700/40 focus:outline-none focus:ring-2 focus:ring-orange-500 shadow-inner w-full" />
+          <input type="email" placeholder="Email" class="px-4 py-3 rounded-lg bg-[#f4ead5] text-stone-900 placeholder-stone-500 border border-amber-700/40 focus:outline-none focus:ring-2 focus:ring-orange-500 shadow-inner w-full" />
+          <button type="submit" class="sm:col-span-2 bg-gradient-to-b from-orange-500 to-red-700 text-amber-50 font-bold py-3 rounded-lg shadow-lg shadow-red-900/50 hover:from-orange-400 hover:to-red-600 hover:shadow-xl transition">
+            Отправить заявку
+          </button>
+        </form>
+        <p class="text-sm text-amber-200/60 mt-4">* Это демо-форма. Позже подключим отправку.</p>
+      </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="bg-stone-950 text-amber-100/70 py-10 border-t-2 border-amber-800/30">
+      <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-sm">© 2026 Книжный клуб «Читаем вместе» <span class="text-orange-500">✦</span></p>
+        <div class="flex gap-6 text-sm">
+          <a href="#" class="hover:text-orange-400 transition">Telegram</a>
+          <a href="#" class="hover:text-orange-400 transition">VK</a>
+          <a href="#" class="hover:text-orange-400 transition">Email</a>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
